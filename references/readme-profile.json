@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 063｜Pixel Metaphor Journal: rebuilds the subject, pose and story of a photo as an editorial pixel collage — one large pixel mask cut from the photo's most memorable outline or negative shape, with a few stepped-edge, square-module figures nested inside and around it, a soft, slightly desaturated limited palette from the photo with one or two vivid accents, light pixel offsets used only as rhythm, a near-white tinted ground with faint paper grain, wide whitespace and a few words set along or inside the pixel shapes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-063 or asks for pixel mask, soft pixel collage or pixel metaphor poster art from a photo.",
+  "short_description": "像素隐喻志：用一个像素大轮廓、柔和色块和负形嵌套，把照片重组成安静的像素隐喻",
+  "zh-CN": {
+    "name": "像素隐喻志",
+    "tagline": "把照片重组成一个像素大轮廓和几块柔和色块之间的小小隐喻。",
+    "look": "从照片里找出一个最好记的大轮廓或负形，做成像素化的“容器”，再把人物、物件和环境压缩成几个阶梯边缘的方块形体，嵌在它里面或外面。颜色取自照片，柔和、略去饱和，只有一两处原色跳出来；局部有轻微的像素错位或缺块，只当节奏。底色是近白的浅色，带一点纸纹，留白很多。几个字或一句短句会藏在负形里、沿轮廓排开或被像素块切断。",
+    "traits": ["核心 Mask", "像素形体", "负形嵌套", "轻微 glitch", "有限色盘", "大留白"],
+    "good": [
+      "轮廓鲜明、剪影好认的主体：一只猫、一个人的侧影、一棵树、一把椅子",
+      "带有包含或遮挡关系的画面：窗里的人、伞下的狗、手里的杯子",
+      "色彩协调、色块分明的照片：海边、花田、纯色墙前的人"
+    ],
+    "poor": [
+      "细节密、需要看清纹理的图：机械零件、刺绣、密集文字招牌",
+      "人很多、轮廓交叠的场景，压成像素后难以分辨",
+      "想要复古游戏界面、Minecraft 方块感或赛博故障风的需求"
+    ]
+  },
+  "en": {
+    "name": "Pixel Metaphor Journal",
+    "tagline": "Rebuilds your photo as a quiet metaphor made of one large pixel outline and a few soft colour blocks.",
+    "look": "The most memorable outline or negative shape in the photo becomes a large pixelated container, and the people, objects and setting are reduced to a few stepped-edge square forms nested inside or around it. Colours come from the photo, soft and slightly muted, with one or two original colours left vivid; small pixel offsets or missing blocks appear only as rhythm. The ground is a near-white tint with faint paper grain and a lot of open space. A few words or a short line hide in a negative shape, run along an edge or get cut by pixel blocks.",
+    "traits": ["Core mask", "Pixel forms", "Nested negative space", "Slight glitch", "Limited palette", "Wide whitespace"],
+    "good": [
+      "Subjects with a strong, readable silhouette: a cat, a person in profile, a tree, a chair",
+      "Scenes where one thing holds or hides another: a person in a window, a dog under an umbrella, a cup in a hand",
+      "Photos with calm, distinct colour areas: a beach, a flower field, someone in front of a plain wall"
+    ],
+    "poor": [
+      "Detailed images that need texture: machine parts, embroidery, shop signs full of text",
+      "Crowded scenes with overlapping outlines, which become hard to read as pixels",
+      "Requests for a retro game interface, Minecraft-style blocks or cyber glitch art"
+    ]
+  },
+  "ja": {
+    "name": "ピクセル隠喩手帳",
+    "tagline": "写真を、大きなピクセルの輪郭といくつかの柔らかな色面がつくる静かな比喩に組み直します。",
+    "look": "写真の中でいちばん記憶に残る輪郭やネガティブスペースを大きなピクセルの「器」にし、人物や物、周りの環境を階段状の縁をもつ少数の四角い形にまとめて、その内側や外側に入れ子にします。色は写真から取り、柔らかく少し彩度を落として、元の色を一、二か所だけ鮮やかに残します。小さなピクセルのずれや欠けはリズムとしてだけ入ります。地はかすかな紙の粒子があるほぼ白の淡い色で、余白は広く、数語や短い一文がネガティブスペースに隠れたり、縁に沿って並んだり、ピクセルに切られたりします。",
+    "traits": ["中心のマスク", "ピクセルの形", "ネガティブスペースの入れ子", "軽いグリッチ", "限られた配色", "広い余白"],
+    "good": [
+      "シルエットがはっきりした主役：猫、横顔の人物、一本の木、椅子",
+      "何かが何かを包んだり隠したりしている場面：窓の中の人、傘の下の犬、手に持ったカップ",
+      "落ち着いた色面がはっきり分かれた写真：海辺、花畑、無地の壁の前の人"
+    ],
+    "poor": [
+      "質感まで見せたい細かい画像：機械部品、刺繍、文字だらけの看板",
+      "人が多く輪郭が重なり合う場面（ピクセルにすると見分けにくくなります）",
+      "レトロゲーム画面、Minecraft 風のブロック、サイバーなグリッチアートを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "픽셀 은유 저널",
+    "tagline": "사진을 큰 픽셀 윤곽 하나와 부드러운 색면 몇 개가 만드는 조용한 은유로 다시 짭니다.",
+    "look": "사진에서 가장 기억에 남는 윤곽이나 네거티브 형태를 커다란 픽셀 '그릇'으로 만들고, 인물과 사물, 주변 환경은 계단 모양 가장자리를 가진 몇 개의 네모 형태로 줄여 그 안팎에 겹쳐 넣습니다. 색은 사진에서 가져와 부드럽고 약간 채도를 낮추되, 원래 색 한두 곳만 선명하게 남깁니다. 작은 픽셀 어긋남이나 빈 칸은 리듬으로만 들어갑니다. 바탕은 옅은 종이 결이 있는 거의 흰색에 가까운 색이고 여백이 넓으며, 몇 단어나 짧은 문장이 네거티브 공간에 숨거나 가장자리를 따라 놓이거나 픽셀에 잘립니다.",
+    "traits": ["중심 마스크", "픽셀 형태", "네거티브 공간 중첩", "가벼운 글리치", "제한된 팔레트", "넓은 여백"],
+    "good": [
+      "실루엣이 뚜렷한 주인공: 고양이, 옆모습의 사람, 나무 한 그루, 의자",
+      "무언가가 무언가를 감싸거나 가리는 장면: 창 안의 사람, 우산 아래 강아지, 손에 든 컵",
+      "차분한 색면이 분명하게 나뉜 사진: 바닷가, 꽃밭, 단색 벽 앞의 사람"
+    ],
+    "poor": [
+      "질감까지 보여야 하는 세밀한 이미지: 기계 부품, 자수, 글자가 빽빽한 간판",
+      "사람이 많고 윤곽이 겹치는 장면(픽셀로 바꾸면 알아보기 어렵습니다)",
+      "레트로 게임 화면, 마인크래프트식 블록, 사이버 글리치 아트를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "دفتر الاستعارة البكسلية",
+    "tagline": "يعيد بناء صورتك استعارةً هادئة من محيط بكسلي كبير وبضع كتل لونية ناعمة.",
+    "look": "يتحوّل أبرز محيط أو فراغ سلبي في الصورة إلى «وعاء» بكسلي كبير، وتُختزل الشخصيات والأشياء والمكان إلى أشكال مربعة قليلة بحواف متدرجة تتداخل داخله وحوله. الألوان مأخوذة من الصورة، ناعمة وخافتة قليلاً، ويبقى لون أصلي أو لونان زاهيين؛ أما الإزاحات البكسلية الصغيرة أو المربعات الناقصة فلا تظهر إلا إيقاعاً. الخلفية لون فاتح قريب من الأبيض بحبيبات ورق خفيفة ومساحات فارغة واسعة، وتختبئ كلمات قليلة أو جملة قصيرة في الفراغ أو تمتد على الحافة أو تقطعها مربعات البكسل.",
+    "traits": ["قناع محوري", "أشكال بكسلية", "فراغ سلبي متداخل", "خلل بصري خفيف", "ألوان محدودة", "فراغ واسع"],
+    "good": [
+      "عناصر ذات ظلّ واضح سهل القراءة: قطة، شخص من الجانب، شجرة، كرسي",
+      "مشاهد يحتضن فيها شيء شيئاً آخر أو يحجبه: شخص في نافذة، كلب تحت مظلة، كوب في يد",
+      "صور بمساحات لونية هادئة ومتمايزة: شاطئ، حقل أزهار، شخص أمام جدار سادة"
+    ],
+    "poor": [
+      "صور مفصّلة تحتاج إلى الملمس: قطع آلات، تطريز، لافتات مكتظة بالكتابة",
+      "مشاهد مزدحمة تتداخل فيها المحيطات، فيصعب تمييزها بعد تحويلها إلى بكسل",
+      "طلب واجهة ألعاب قديمة أو مكعبات على طريقة ماينكرافت أو فن الخلل الرقمي السيبراني"
+    ]
+  }
+}
